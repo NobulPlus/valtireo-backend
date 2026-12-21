@@ -23,7 +23,7 @@ class DatabaseSeeder extends Seeder
         $organization = Organization::query()->firstOrCreate(
             ['code' => 'VALTIREO'],
             [
-                'name' => 'Valtireo Demo Organization',
+                'name' => 'OrgaviaHR',
                 'email' => 'admin@valtireo.test',
                 'phone' => '+2340000000000',
                 'website' => 'https://valtireo.test',
